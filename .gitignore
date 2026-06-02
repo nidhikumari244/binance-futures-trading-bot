@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+logs/*.log
+!logs/.gitkeep
+!logs/sample_*.log
+!logs/market_order.log
+!logs/limit_order.log
